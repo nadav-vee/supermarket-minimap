@@ -167,7 +167,7 @@ export function GamifiedMinimap({ quest, onNewList, ref }: GamifiedMinimapProps)
               <span>I’m at marker</span>
               <select value="" onChange={(e) => snapToNode(e.target.value)}>
                 <option value="" disabled>
-                  Choose
+                  Pick
                 </option>
                 {anchors.map((n) => (
                   <option key={n.id} value={n.id}>
