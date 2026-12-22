@@ -24,6 +24,9 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+        env:
+          # Optional: address of the service in server/. Set it as a repository variable.
+          VITE_LIST_AI_URL: ${{ vars.VITE_LIST_AI_URL }}
       - uses: actions/checkout@v4
         with:
           ref: gh-pages

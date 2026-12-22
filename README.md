@@ -1,123 +1,59 @@
-# Gamified supermarket minimap
+# מדריך השוק
 
-Pick a shopping list, get the shortest walk through the store, and collect the items on an RPG-style map.
-Stores are plain JSON files: the code knows nothing about any particular shop.
+כותבים רשימת קניות חופשית, מקבלים מסלול בין הדוכנים עם מחיר משוער, והולכים אחריו במפה או ב-AR.
+המפה המובנית היא של שוק מחנה יהודה בירושלים.
 
-**Play it:** https://nadav-vee.github.io/supermarket-minimap/ (updated on every push to `main`)
+**לניסיון בטלפון:** https://nadav-vee.github.io/supermarket-minimap/
+
+## המסכים
+
+1. **הרשימה**: טקסט חופשי ("קילו וחצי עגבניות, 12 ביצים, חלה").
+2. **אישור**: המסלול, מה הבנו מכל שורה, הדוכן והמחיר. הכול ניתן לשינוי.
+3. **המפה**: מבט מלמעלה סביבכם, מסתובב עם כיוון ההליכה. צהוב: היעד הבא. לבן: יעדים אחרים. טורקיז: דוכנים שלידכם.
+4. **AR**: חיצים על הרצפה, מסגרת סביב הדוכן או המוצר, איך נראה היעד ומה לידו. בתוך חנות הסימון מגיע למדף, לארגז או לדלפק.
+5. **מפת השוק**: טעינת מפה, מחירון ותמונות של דוכנים.
+
+ההדגמה הולכת לבד ומציירת את השוק מתוך המפה. הכפתור "הדגמה" עובר למיקום חי (צעדים, מצפן ו-GPS), והכפתור "מצלמה" ב-AR מחליף את הציור בתמונה מהמצלמה.
+
+## מה אמיתי ומה משוער
+
+| נתון | מקור |
+| --- | --- |
+| רחובות, צורתם ובניינים | OpenStreetMap |
+| שמות העסקים, הרחוב והתחום של כל אחד | [machne.co.il](https://www.machne.co.il/category/%D7%9E%D7%A4%D7%AA-%D7%94%D7%A9%D7%95%D7%A7) |
+| מראה וצבעים | נלמדו מצילומי האתר, רובם מ-2011. הצילומים עצמם אינם כאן, כי הזכויות אינן שלנו |
+| המוצרים בכל דוכן | הערכה לפי התיאור באתר |
+| **מחירים** | **הערכה, לא נבדקו** |
+| **מיקום לאורך הרחוב** | **הערכה, חוץ מ-8 עסקים שנקודת הייחוס שלהם מוכרת** |
+| **סידור המדפים והדלפקים** | **הערכה** |
+
+## עדכון המפה
+
+- **מחירון:** במסך "מפת השוק" מורידים את המחירון, עורכים באקסל וטוענים בחזרה. עמודות: `דוכן, מוצר, מחיר, יחידה, מיקום`. מיקום נכתב `מדף ימין 2 קומה 3`, `ארגז -0.5` (מ-‎-1 בשמאל עד 1 בימין) או `דלפק`. מחיר שנטען נחשב בדוק.
+- **תמונות:** צילום חזית מחליף את הציור, והצבעים נלקחים ממנו.
+- **שוק אחר:** מורידים את המפה כקובץ JSON, משנים וטוענים. המבנה מוגדר ב-`src/types/market.ts`; היחידות הן מטרים. אם משהו חסר, המסך מפרט מה לתקן.
+
+מה שנטען נשמר רק באותו מכשיר. כדי לעדכן לכולם, עורכים את `data/source` ומריצים `npm run build:map`.
+
+## קריאת הרשימה עם AI
+
+כברירת מחדל הרשימה נקראת במכשיר, בלי AI. כדי להפעיל AI צריך שירות קטן שמחזיק את מפתח ה-API, כי אתר סטטי לא יכול לשמור סוד:
+
+```bash
+cd server && npm install && npx wrangler secret put ANTHROPIC_API_KEY && npm run deploy
+```
+
+אחר כך בונים את האתר עם `VITE_LIST_AI_URL` שמצביע לכתובת השירות. אם השירות לא עונה, הרשימה נקראת במכשיר.
+
+## פיתוח
 
 ```bash
 npm install
-npm run dev       # play it
-npm test          # engine tests, plus validation of every file in data/stores/
-npm run build     # type-check and production build
+npm run dev
+npm test
+npm run build
 ```
 
-## Using it in an app
+דחיפה ל-`main` בודקת, בונה ומפרסמת. הגרסה הקודמת, לסופרמרקט, נמצאת בענף `supermarket-version`.
 
-```tsx
-import { StoreQuest } from './components/StoreQuest';
-import { stores } from './data/stores';
-
-<StoreQuest stores={stores} />
-```
-
-`StoreQuest` is the whole feature (list builder, map and checklist). To use the map alone, pair the
-`useShoppingQuest(store)` hook with `<GamifiedMinimap quest={quest} onNewList={...} />`.
-
-The components need React 19 and nothing else. `src/data/stores.ts` uses Vite's `import.meta.glob`; in another
-bundler, replace it with ordinary JSON imports. The Rubik font is loaded in `src/main.tsx` and is optional.
-
-### Positioning
-
-There is no indoor GPS, so the player moves by tapping the map, using the joystick or arrow keys, or pressing
-"Walk to next item". Real positioning goes through the map's ref:
-
-```tsx
-const map = useRef<MinimapHandle>(null);
-map.current?.snapToNode('a3-front');                              // QR code or aisle marker
-map.current?.applyDeadReckoning({ distance: 0.7, heading: 90 });  // step counter, floorplan degrees
-```
-
-"Use phone sensors" is a built-in step counter and compass. It needs HTTPS and drifts over time, so shoppers
-correct it with "I'm at marker". Browsers do not scan QR codes for you: connect a scanner and pass the matching
-node id to `snapToNode`.
-
-## Store schema
-
-The full types are in [`src/types/store.ts`](src/types/store.ts). Coordinates are in grid units (metres by
-default), from the top-left corner, with `y` pointing down. Headings are degrees clockwise: 0 right, 90 down,
-180 left, 270 up.
-
-```jsonc
-{
-  "schemaVersion": 1,
-  "metadata": {
-    "id": "corner-shop",
-    "name": "Corner Shop",
-    "floorplanDimensions": { "width": 12, "height": 10 },
-    "entranceNodeId": "entrance",
-    "checkoutNodeIds": ["till"],
-    "currency": "ILS",
-    "metersPerUnit": 1,   // optional, default 1
-    "upBearing": 0        // optional: compass bearing of "up" on the plan, for phone sensors
-  },
-  "graph": {
-    "nodes": [
-      { "id": "entrance", "type": "entrance", "x": 2, "y": 9 },
-      { "id": "a1-front", "type": "aisle_intersection", "x": 2, "y": 7, "aisle": "Aisle 1", "anchor": "A1" },
-      { "id": "a1-1", "type": "shelf_front", "x": 2, "y": 4, "aisle": "Aisle 1", "heading": 270 },
-      { "id": "till", "type": "checkout", "x": 8, "y": 8 }
-    ],
-    "edges": [
-      { "from": "entrance", "to": "a1-front", "weight": 2 },
-      { "from": "a1-front", "to": "a1-1", "weight": 3 },
-      { "from": "a1-front", "to": "till", "weight": 7.3 }   // 6.08 long x 1.2 congestion
-    ]
-  },
-  "shelves": [
-    { "id": "s1", "label": "Dairy", "category": "Dairy", "x": 3, "y": 2, "width": 1, "height": 4 }
-  ],
-  "products": [
-    {
-      "id": "milk", "name": "Milk", "category": "Dairy", "price": 7.1, "imageUrl": "/milk.png",
-      "nodeId": "a1-1", "side": "right",
-      "alternateLocations": [],   // optional: other shelves with the same product
-      "substituteIds": []         // optional: what to offer when it is sold out, best first
-    }
-  ]
-}
-```
-
-- **`side`** is relative to someone facing the node's `heading`. Shoppers coming the other way see it flipped.
-- **`weight`** is distance x congestion and must be at least the distance. Edges work in both directions.
-- **`anchor`** is the text on a physical marker; nodes that have one appear in the "I'm at marker" menu.
-- **`price`** may be `null` when it is unknown.
-
-## Adding a store
-
-1. Measure the floor and add each shelf as a rectangle in `shelves`.
-2. Put nodes at the entrance, checkouts, aisle ends and in front of shelf sections. Keep shelf nodes in
-   neighbouring aisles more than 1.5 units apart, which is the pick-up distance.
-3. Connect nodes that people can walk between in a straight line.
-4. Add products by hand, or from a video as described below.
-5. Save it as `data/stores/<id>.json` and run `npm test`. The test names any edge that crosses a shelf, any
-   unreachable node and any broken reference.
-
-The store then appears in the picker. No code changes are needed. An invalid file is left out and the reasons
-are logged to the browser console. The two sample stores come from `npm run generate:stores`, which is also a handy
-starting point for regular grid layouts.
-
-### Products from a walkthrough video
-
-[`scripts/ingest_store_video.py`](scripts/ingest_store_video.py) takes a phone video, a layout with its graph and
-shelves in place, and a short CSV saying when you passed which node. It extracts keyframes with ffmpeg, asks a
-vision model what is on the shelves, and writes a store file with the products filled in. The top of the script explains
-how to record the video. Use `--dry-run` to see how many billed requests a video needs, and review the
-result: it is a template, not a finished importer.
-
-## How routes are planned
-
-- Shortest paths: Dijkstra for the distances between stops, A* for the live path to the next item.
-- Order of stops: exact (Held-Karp) up to 15 distinct shelf spots, nearest neighbour with 2-opt above that. Both end at
-  the checkout nearest the last item.
-- The route is recalculated after every collect, skip, swap, recalibration or detour.
+נתוני הרחובות והבניינים: © תורמי OpenStreetMap, ברישיון [ODbL](https://www.openstreetmap.org/copyright).

@@ -1,0 +1,111 @@
+# רחוב | שם | stall/shop | קטגוריה | צבע שלט,צבע כיתוב | צבעי סחורה | איך זה נראה | מוצרים | עוגן מיקום x,y (רק אם ידוע מ-OSM)
+# רשימת העסקים, הרחובות ותחומי העיסוק: machne.co.il. צבעים ותיאורי מראה: נלמדו מצילומי האתר, רובם משנת 2011.
+tapuach|אליהו יודאיקה|shop|יודאיקה|#6b4a2a,#f3e3bd|#c9a35a,#8a6a3c,#e8d9b0|קירות מלאים חנוכיות, גביעים ומזוזות||
+tapuach|התפוח 1 - בר מיצים|stall|מיצים|#e8361c,#ffffff|#ff6a1f,#f7a21b,#d92b12|ערמות תפוזים בחזית הדוכן|juice,orange,pomegranate|
+tapuach|א.ר דגים|stall|דגים|#3c5a66,#ffffff|#9fb3ba,#5e6d73,#c7a24a|בריכת דגים חיים ודלפק קרח|carp,tilapia,mullet,salmon|
+tapuach|דוד וצחי דגים|stall|דגים|#8fcf4a,#ffffff|#3aa33a,#cfd8d8,#e79a80|שלט ירוק בהיר, מקרר תצוגה ירוק ארוך ומנורות צבעוניות|salmon,tuna-steak,seabream,mullet,tilapia|
+tapuach|פיצוחי מזרחי|stall|פיצוחים|#23235c,#ffffff|#c98f3a,#7a4a25,#e0bd72|סוכך כחול כהה ומתחתיו מגשי פיצוחים|almonds,cashew,peanuts,sunflower,raisins,dates,lentils|
+tapuach|אטליז סימן טוב|shop|בשר|#f4f4f4,#d4281e|#c94a45,#e9a49c,#8f2f2a|שלט לבן עם כיתוב אדום ומקרר בשר ארוך בחזית|entrecote,beef,ground-beef,chicken-breast,chicken,turkey|
+tapuach|אטליז שבתאי|shop|בשר|#7a4a28,#ffffff|#c94a45,#e9a49c,#b9b9b9|דלפק עם קופה ומשקל, מאחוריו חדר קירור|chicken,chicken-legs,chicken-breast,beef,ground-beef|
+banai|האגס 1|shop|מסעדה|#6f7f3a,#ffffff|#7d8f45,#c9a35a,#8a6a3c|תריסי עץ ירקרקים ושולחנות בחוץ||
+banai|פיצוחים בשוק|stall|פיצוחים|#ffd91f,#1d2f7a|#d98a2b,#8e2a2a,#e8c36a|שלטים צהובים גדולים עם כיתוב כחול ואדום, דוכן פתוח ארוך|sunflower,almonds,cashew,peanuts,pistachio,walnuts,cranberries,dates,apricots|
+banai|פסלדס תבלינים|shop|תבלינים|#8a4b22,#ffffff|#e8761f,#e8b531,#c9b48a|שקי בד פתוחים עם עדשים כתומות וקטניות|lentils,chickpeas,beans,turmeric,cumin,paprika,ginger|
+banai|ממתקי אזובל|shop|ממתקים|#ffb81f,#d4281e|#f2508a,#46b34a,#ffcf2b|שלט צהוב-כתום עם אותיות אדומות וארגזי ממתקים צבעוניים|candy,chocolate|
+banai|תבליני פדידה|stall|תבלינים|#f2c81b,#c4231a|#b8321e,#d9a02a,#8c6a35|שלט צהוב עם אותיות אדומות וקערות תבלינים בשורה|paprika,cumin,turmeric,hawaij,baharat,black-pepper,zaatar,sumac,cinnamon,salt|
+banai|אלי דגים|stall|דגים|#2a86c8,#ffffff|#1c5fae,#cfdbe2,#9fb3ba|חזית כחולה עם ציורי דגים לבנים|mullet,seabream,tilapia,salmon,tuna-steak|
+banai|הבסטה של עליזה|stall|ירקות|#8b8f5a,#ffffff|#5e2a6b,#7fb23a,#e2453a|פתח אבן מקושת עם תריסים ירוקים ומדרגות של ירקות צבעוניים|lettuce,scallion,pepper,eggplant,tomato,cucumber,cabbage,cauliflower,parsley,coriander,dill,mint,zucchini,corn,hot-pepper,red-onion|
+banai|מאפיית טלר|shop|מאפים|#a8642a,#ffffff|#b5712f,#d9a45c,#7a4a22|סלי קש עם לחמי מחמצת וזרעים|sourdough,whole-bread,bread,challah,baguette|
+afarsek|זנגי מצעים|shop|לבית|#3f6fb0,#ffffff|#c94a7a,#4a7ac9,#e8d9b0|ערמות מצעים וכריות עד התקרה||
+afarsek|כלי בית שלום|shop|לבית|#c4231a,#ffffff|#e2453a,#4a9ad9,#f2a0c0|כלי מטבח צבעוניים תלויים בחזית|disposable,soap|
+afarsek|כובעי מרים|shop|אופנה|#2d3a5a,#ffffff|#8a4b6b,#4a6a9a,#c9a35a|כפתורים, צמר וכובעים בכניסה||
+afarsek|אנקונה|shop|לבית|#b09a72,#3a2a1a|#c9b48a,#9aa58a,#d9c9b0|גלילי מפות ניילון עומדים בשורה||
+afarsek|אנקונה 2|shop|לבית|#e8863a,#ffffff|#4a7ac9,#e2c9a0,#c94a4a|כובעים תלויים מעל ערמות וילונות||
+afarsek|יוסף כהן|shop|לבית|#6a5a3a,#ffffff|#c9a35a,#4a7ac9,#b9b9b9|מדפים עמוסים ליד הכניסה|disposable,turmeric,tea|
+afarsek|אתיופיה - תבלינים|shop|תבלינים|#5a3a26,#f2d9a0|#c9a878,#e0c79a,#8f6a3a|ארגזי ג'ינג'ר טרי בכניסה|ginger,hawaij,turmeric,lentils,chickpeas,coffee-beans|
+afarsek|כלבו|shop|לבית|#7a7a7a,#ffffff|#b9b9b9,#c94a4a,#4a6a9a|סירים, סכינים ומפות בכניסה|disposable,soap|
+shazif|מאפיית הדקל|shop|מאפים|#a8842f,#ffffff|#c9a03a,#8f6a2a,#e0c26a|ארגזי עץ עם לחמניות וזרעים|whole-bread,bread,sourdough,baguette,challah|
+shazif|קפה מזרחי|shop|בית קפה|#3a2a22,#f2e3c0|#7a4a2a,#c9a35a,#e8d9b0|בר עם מאפים ותמונה גדולה על הקיר||
+shazif|עוגיות עבאדי|stall|מאפים|#6a5648,#ffffff|#c98f4a,#e0b577,#a86a30|דוכן פינתי עם ערמות עוגיות עבאדי טבעתיות|cookies,beigale|
+shazif|אחים חממי|stall|תבלינים|#6b1f24,#ffffff|#b5652a,#d9954a,#8a4a22|ערמת שקדים גדולה ושלט בורדו|almonds,walnuts,tea,cumin,paprika,cinnamon,zaatar|
+shazif|נעמי וינטאג'|shop|אופנה|#c94a6b,#ffffff|#d94a7a,#4a9ad9,#7a3a6b|צעיפים ובגדים תלויים בחזית||
+shazif|אליהו כהן|shop|לבית|#2f6b4a,#ffffff|#4a9ad9,#c94a4a,#e8d9b0|חנות כלים עם מגבות תלויות בכניסה|disposable,soap|
+shazif|כלי בית ומתנות|shop|לבית|#b03a7a,#ffffff|#e2458a,#46b34a,#4a9ad9|קופסאות פלסטיק ורודות, ירוקות וכחולות בחוץ|disposable,soap|
+shaked|מזרחי פיצוחים|stall|פיצוחים|#e0b06a,#4a3a2a|#e8b52a,#c98f4a,#a32a22|שני פתחים בקיר אבן ושלטי עץ בהיר|almonds,walnuts,pistachio,sunflower,raisins,apricots,dates,cumin,beans|
+shaked|הפירות והירקות של איציק|stall|פירות וירקות|#e89a1f,#3a2214|#f2a63a,#e2653a,#c9c23a|ארגזי אפרסקים וענבים ברשתות|peach,grapes,apple,banana,tomato,cucumber,onion,potato,carrot,watermelon,lemon,garlic,sweet-potato,strawberry|
+shaked|ממתקי יעקב אהרון|stall|ממתקים|#f2e01b,#1a1a1a|#f28a8a,#d92b2b,#3aa33a|שלטי מבצע צהובים וארגזי סוכריות גומי|candy,chocolate|
+shaked|אטליז רומן ומאיר|shop|בשר|#c4231a,#ffffff|#c94a45,#e9a49c,#e8c22a|קיר אבן עם שלט אדום ומקררי תצוגה בחוץ|beef,ground-beef,chicken,chicken-breast,chicken-legs,turkey|
+shaked|פריאל בן דניאל|shop|לבית|#2f8a4a,#ffffff|#e2453a,#4a9ad9,#46b34a|מדפי כלים צבעוניים בחוץ|disposable,soap|
+tut|אילנית - עיצוב תכשיטים|shop|תכשיטים|#5a5a5a,#ffffff|#b9b9b9,#c9a35a,#8a6a3c|חלון תצוגה עם שלט אפור||
+tut|מוריס|shop|מסעדה|#7a8a9a,#ffffff|#c94a45,#c98f4a,#d9d9d9|דלפק עץ ומקרר משקאות אדום||
+tut|פסטה בסטה|shop|מסעדה|#2f6b6b,#ffffff|#e0bd72,#c94a3a,#46803a|שולחנות גבוהים ברחוב לאורך החזית|pasta|103,204.7
+tut|אטליז רפאל|shop|בשר|#8f2f2a,#ffffff|#c94a45,#e9a49c,#b9b9b9|נתחי בשר תלויים מאחורי הדלפק|lamb,beef,entrecote,ground-beef|
+tut|תבליני בן דוד יוסף|stall|תבלינים|#b8321e,#ffffff|#d9a02a,#b8321e,#8c6a35||paprika,cumin,turmeric,black-pepper,zaatar,sumac,salt|
+egoz|האטצ'|shop|מסעדה|#1f2f3a,#f2c81b|#c98f4a,#8f2f2a,#46803a|בר בירה עם שלט כהה|beer,hotdogs|
+egoz|אלדו|shop|גלידה|#c9202a,#ffffff|#f2e3c0,#7a4a2a,#f28ab0|מקרר גלידות צבעוני בחזית||111.5,194.5
+egoz|ג'חנון בר|shop|מסעדה|#d9b0a0,#8f2f2a|#e0bd72,#c94a3a,#d9d9d9|שולחנות קטנים מתחת לגגון ורדרד||105.2,171.2
+egoz|פרי האדמה|shop|קרמיקה|#e8e3d8,#4a6a7a|#b9a58a,#7a9aa8,#d9d0c0|שלט לבן בעברית ובאנגלית וחלונות רחבים||
+egoz|הממתקים של ברוך|stall|ממתקים|#f2571f,#ffffff|#f2508a,#ffcf2b,#4ab0e0|פסיפס של ממתקים עטופים וקיר תכלת לידו|candy,chocolate,juice,cola,water|
+egoz|האגוז 30|shop|אופנה|#e8e8e8,#2a2a2a|#4a3a3a,#8a6a4a,#c9c9c9|מדפים לבנים עם נעליים ותיקים||
+egoz|קפה עדין|shop|קפה|#f2efe8,#c4231a|#5a3a26,#8a5a35,#b8321e|שלט לבן גדול עם ציור מטחנה, בעברית ובאנגלית|coffee,coffee-beans,paprika,cumin,hawaij|
+egoz|פרחי הרקפת|stall|פרחים|#3f5a4a,#ffffff|#e2458a,#f2f2f2,#f2a63a|דליי פרחים מכל צדי הכניסה|flowers|
+egoz|רוזה|shop|תכשיטים|#8a7a3a,#ffffff|#c9a35a,#9a9a8a,#d9c06a|תצוגת תכשיטי זהב על דוגמניות בד||
+egoz|קה פאסה|shop|מסעדה|#e86a1f,#ffffff|#e8862a,#8a5a35,#c94a3a|כיסאות עץ ובר פתוח לרחוב|beer|
+egoz|פישנצ'יפס|shop|מסעדה|#2a7a9a,#ffffff|#e0bd72,#9fb3ba,#46803a|דלפק נירוסטה פתוח||
+egoz|תבליני בן דוד|stall|תבלינים|#3f5f66,#ffffff|#d9652a,#e0a04a,#8a4a22|מגשי תבלינים אדומים וכתומים ושלטי מחיר ורודים|paprika,turmeric,cumin,sumac,zaatar,baharat,cinnamon,lentils,beans,cranberries,raisins|
+egoz|עוזי אלי - איש האתרוגים|stall|מיצים|#d9cc8a,#3a4a1a|#a8b83a,#c9b46a,#7a4a25|דוכן עץ עם סוכך קרם ואתרוגים ירוקים|juice|116.3,205.2
+eshkol|מרכז אתני אתיופי|shop|תבלינים|#8a4b22,#ffffff|#c9a35a,#46803a,#c94a3a|מדפי ספרים, תבלינים ובגדים רקומים|coffee-beans,hawaij,ginger,lentils|
+eshkol|הפרלמנט של השוק|shop|בית קפה|#6a5a3a,#ffffff|#c9a35a,#c94a3a,#8a6a3c|קיר אבן מכוסה בתמונות ישנות|juice,arak|
+eshkol|חצ'אפוריה|shop|מאפים|#a8321f,#ffffff|#e0bd72,#c98f4a,#f2e3c0|קיר אדום עם סמל עגול||13.6,113.8
+eshkol|מוסלין|shop|גלידה|#e8dcc0,#4a3a2a|#f28ab0,#c9d94a,#e8453a|קיר לבנים לבן ונקי||20,120.3
+eshkol|הימליה|shop|טבע|#1f8a7a,#ffffff|#46b38a,#d9e8e0,#8ab04a|חנות לבנה-ירוקה עם מדפים מוארים|tea,soap|
+eshkol|סלון דייב|shop|שירותים|#4a4a5a,#ffffff|#b9b9b9,#c94a4a,#4a6a9a|מספרה||
+yehuda|מעדניית חי בונה|shop|מעדנייה|#4a1712,#ffffff|#c4231a,#d9a02a,#8f2f2a|סוכך אדום, שלט עץ כהה עם אותיות לבנות ומקרר תצוגה אדום|sausage,hotdogs,matbucha,eggplant-salad,hummus,olives,yellow-cheese|
+yehuda|כיפה מן|shop|יודאיקה|#f2c81b,#c4231a|#4a6a9a,#8a4b6b,#e8d9b0|שלט צהוב ואדום באנגלית ועמודי כיפות בחוץ||
+yehuda|המקום של שי|shop|אופנה|#3a5a4a,#ffffff|#46b34a,#c94a8a,#4a7ac9|צעיפים וכובעים תלויים בכל החזית||
+yehuda|מספרת רענן|shop|שירותים|#d9d9d9,#2a2a2a|#b9b9b9,#c94a4a,#e8e8e8|מספרה עם כיסאות ישנים||
+yehuda|יאס ובנו נג'אח|stall|קטניות|#b0922a,#ffffff|#c9a01f,#a8641f,#e0d072|שקי בד פתוחים עם קטניות צהובות וחומות|lentils,chickpeas,beans,rice,bulgur,raisins,dates,cumin,paprika,black-pepper|
+yehuda|מרכז החמוצים שמשון|stall|חמוצים|#e0b81f,#3a2214|#5a2440,#8a9a3a,#e8b52a|מגשי נירוסטה עם זיתים סגולים, ירוקים ומלפפונים|olives,pickles,schug,matbucha,eggplant-salad,hot-pepper,goat-cheese,hummus|
+yehuda|בית המרקחת בקשי|shop|שירותים|#2f8a4a,#ffffff|#e8e8e8,#46b34a,#b9b9b9|שלט ירוק עם סמל בית מרקחת מעל גגון||
+yehuda|תבליני מימון|shop|תבלינים|#8a5a2a,#ffffff|#c4391a,#a8962f,#5a6a3a|מדפי עץ בהיר עם קערות תבלינים ותוויות צהובות|paprika,cumin,turmeric,baharat,black-pepper,cinnamon,zaatar,coffee,tea,ginger|
+yehuda|סופר שוק|shop|סופרמרקט|#c4231a,#ffffff|#d92b2b,#3a62c9,#e8e8e8|סוכך פסים אדום-לבן ושני שלטים אדומים סגלגלים|milk,butter,cottage,oil,sugar,flour,pasta,canned-corn,tomato-paste,canned-tuna,salt,rice,water,cola,beer,tissue,soap,chocolate,tahini,yellow-cheese|
+yehuda|האחים נאמן|shop|תבלינים|#a8962f,#ffffff|#c9a01f,#8a5a35,#d9d9d9|קיר של קופסאות פח עם תוויות צהובות|paprika,cumin,turmeric,hawaij,sumac,lentils,beans,rice,almonds,raisins|
+yehuda|אוחיון ביצים|stall|ביצים|#f4f0dc,#d4281e|#f2efe8,#d9c9b0,#e8d23a|ערמות תבניות ביצים ושלט לבן-צהוב, כיתובי מבצע באדום|eggs|
+yehuda|האחים חמוי|shop|בשר|#a3201a,#ffffff|#b9c4c9,#c94a45,#8a5a35|מקררי זכוכית לאורך הקיר|beef,ground-beef,chicken-breast,turkey,hotdogs,entrecote|
+yehuda|האחים שמביקו|stall|פירות|#6a8a86,#ffffff|#c4562a,#8f2f2a,#e89a7a|עגבניות ופירות אדומים בחזית ושלט מחיר על לוח שחור|apple,grapes,peach,orange,clementine,banana,pomegranate,lemon,strawberry,tomato|
+yehuda|מאפיית אחים חבה|shop|מאפים|#6a6a6a,#ffffff|#c96a2a,#e0a05a,#f2d9b0|מגש חלות חמות ובגטים על הדלפק|lafa,pita,baguette,bread,beigale,challah|
+yehuda|משקאות דוד חיים|shop|משקאות|#1f1f1f,#f2e01b|#c9203a,#3a62c9,#46803a|שלט שחור עם אותיות צהובות ובקבוקי יין על שולחן אדום|wine,white-wine,beer,arak,cola,water|
+yehuda|מרכז הפרי|stall|פירות|#6aa84a,#ffffff|#8f3a6b,#a8d072,#5a1a35|ארגזי ענבים אדומים וירוקים|grapes,apple,orange,clementine,banana,avocado,mango,watermelon,lemon,pomegranate|
+yehuda|פיצוחי מחנה יהודה|stall|פיצוחים|#5a3a1a,#f2d9a0|#c98f3a,#a8642a,#e0b577|קיר תאי עץ עם צנצנות וערמות פיצוחים|almonds,cashew,peanuts,pistachio,walnuts,dates,cranberries,sunflower,apricots|
+yehuda|כהן חמוצים|stall|חמוצים|#a3201a,#ffffff|#e8762a,#8f2f2a,#c9a01f|תאורה אדמדמה, שלט אדום ומגשי זיתים|olives,pickles,matbucha,harissa,schug,pickled-lemon|
+yehuda|א.פ ישר - כלבו|shop|לבית|#4a6a9a,#ffffff|#d9d9d9,#c94a4a,#46b34a|מדפים עם כלי בית|disposable,soap,tissue|
+yehuda|עזורא משקאות|stall|מיצים|#5a5a6a,#ffffff|#8a3a2a,#e0d072,#e8a04a|דוכן שתייה קטן ליד חלון|juice|
+yehuda|אטליז אחים בטאט|shop|בשר|#1f5a52,#ffffff|#e9a49c,#c94a45,#d9d9d9|דלפק שיש לבן עם חלקי עוף|chicken,chicken-breast,chicken-legs,beef,ground-beef|
+yehuda|עוגת חן|shop|מאפים|#3a3aa3,#f28a5a|#c98f4a,#8a5a2a,#d9334a|שלט כחול-סגול עם אותיות כתומות|ciabatta,beigale,cookies,bread,burekas,rugelach|
+yehuda|מעדני אורי ובניו|shop|מעדנייה|#6a8ac9,#ffffff|#d9a81f,#8a2a5a,#8a9a4a|קיר שימורים ומגשי סלטים בחזית|hummus,matbucha,eggplant-salad,olives,pickles,sausage,bulgarian,canned-tuna|
+yehuda|אופנת עזיז|shop|אופנה|#2a2a2a,#ffffff|#e8e8e8,#3a4a6a,#1f1f1f|חולצות וג'ינסים תלויים בחוץ||
+yehuda|ביוקה|shop|אופנה|#4a8a3a,#ffffff|#c98ab0,#8ab0c9,#e8d9b0|שלט ירוק מעוגל ושמלות בחוץ||
+yehuda|מינימרקט יעקב|shop|סופרמרקט|#5a5a5a,#ffffff|#4a7ac9,#e2453a,#f2c81b|מדפים צפופים עד התקרה|milk,cottage,butter,eggs,bread,oil,sugar,pasta,salt,canned-corn,canned-tuna,tomato-paste,water,cola,tissue,soap,flour|
+yehuda|חכמת הבורקס מחיפה|shop|מאפים|#d98a96,#f2d23a|#e0a05a,#c9763a,#f2d9b0|סוכך ורוד ארוך עם כיתוב צהוב וכיסאות מתקפלים|burekas|
+etz|קפה רוסטרס|shop|קפה|#2a1f1a,#ffffff|#4a2f1f,#7a4a2a,#1f1512|מכונת קלייה ופולי קפה|coffee-beans,coffee|106.2,134.4
+etz|תכשיט לכל תכשיט|shop|תכשיטים|#e8e8e8,#c94a4a|#4ab0e0,#f2a63a,#e2453a|חנות קטנה עם שרשראות חרוזים צבעוניות||
+etz|מוסרי - מוצרי עישון|shop|שירותים|#f2d9a0,#7a1f1a|#8a6a3c,#c94a3a,#5a5a5a|שלט קרם עם אותיות בורדו גדולות||
+etz|טעם הפרי|stall|פירות|#b89a5a,#3a2214|#c4231a,#a8a03a,#e8a04a|מקרר אדום ארוך עם פירות חתוכים, דשא סינתטי בחזית|juice,pineapple,mango,passionfruit,strawberry,pomegranate|
+etz|טחינה המלך|shop|מזווה|#1f1f1f,#ffffff|#e0d0b0,#b9a58a,#8a8a8a|שלט שחור עם אותיות לבנות, קירות של דליי טחינה וריחיים|tahini,halva|
+etz|בשקביץ - קפה ותבלינים|shop|תבלינים|#f4f0ea,#a3201a|#46803a,#d9c9b0,#8a5a35|שלט לבן עם ציור תבלינים ודלפק עם קופסאות קטנות|coffee,coffee-beans,tea,cumin,paprika,cinnamon,black-pepper,baharat|
+etz|סושיודה|shop|מסעדה|#f4f4f4,#6a6a6a|#d9c9b0,#e2653a,#46803a|שלט לבן דק ובר עץ||
+etz|חומות היין|shop|משקאות|#4a1f1a,#ffffff|#5a1a25,#8a5a35,#e8e8e8|מדפי עץ עם בקבוקי יין|wine,white-wine,arak|
+etz|פרי הר|stall|פירות|#46602a,#ffffff|#f2a01f,#46802a,#a8641f|שורת אננסים על ארגז ירוק|pineapple,mango,avocado,passionfruit,walnuts,banana,apple|
+etz|אטליז ברכת אהרון|shop|בשר|#b08a4a,#ffffff|#e9a49c,#c94a45,#d9a45a|דלפק נירוסטה בפינה, ליד אגריפס|chicken-breast,chicken,turkey,beef,ground-beef,lamb|135,224
+etz|מעדני צדקיהו|shop|גבינות|#3a4a5a,#ffffff|#f2ead0,#d9c072,#b9b9b9|מקררים עם גלגלי גבינה לבנים|bulgarian,safed,kashkaval,feta,yellow-cheese,labaneh,olive-oil,olives|
+etz|פירות הג'ונגל|stall|פירות|#c4562a,#ffffff|#c4391a,#a8b83a,#e8a01f|סורג כתום מעל פתח אבן, ערמות פירות ומנורות חשופות|passionfruit,mango,pineapple,strawberry,grapes,peach,apple,dates|
+etz|חיות יהודה|shop|חיות|#2a4a8a,#ffffff|#c94a4a,#4a9ad9,#8a4b8a|ציוד צבעוני לחיות על הקיר||
+etz|החמישי במאי|shop|מסעדה|#8a3a2a,#ffffff|#c98f4a,#46803a,#8a5a35|בר אוכל עם שולחנות גבוהים||
+etz|טורמלין|shop|תכשיטים|#f4f4ea,#a8a03a|#d9d9d9,#c9a35a,#b9b9b9|שלט לבן נקי עם כיתוב ירקרק||
+etz|מאפיית פילאס|shop|מאפים|#d9a45a,#3a2214|#5a2f1a,#d98f2a,#a8642a|מגשי רוגלך וקרואסון שוקולד מבריקים|rugelach,cookies,burekas,challah,bread|
+etz|פרג תבלינים|shop|תבלינים|#5a2f1a,#ffffff|#a88a72,#8a6a52,#c9b0a0|שקי יוטה עם שלטים לבנים בכתב יד|paprika,cumin,turmeric,black-pepper,cinnamon,baharat,hawaij,salt,rice|
+etz|מפגש השייח'|shop|מאפים|#24283a,#ffffff|#e8a04a,#e0c79a,#c4231a|שלט שחור עם אותיות לבנות ושרשרת פיתות תלויה|pita,lafa,burekas|
+etz|קפה דנון|shop|קפה|#4a3a2a,#e8b52a|#2fa898,#6a2f1f,#8a5a35|דלתות טורקיז ישנות ושלט כהה עם אותיות זהב|coffee,coffee-beans,tea|
+etz|חנות המפעל של פרג|shop|מזווה|#8a6a2a,#ffffff|#5a5a1f,#c9a04a,#2a2f1a|שורות בקבוקי שמן זית על דלפק עץ|olive-oil,schug,harissa,pickled-lemon,tahini,honey,garlic|
+etz|באשר גבינות|shop|גבינות|#4a1f1f,#ffffff|#e0b52a,#f2e3b0,#5a1a25|דלפק גבינות ולידו קיר יינות כהה|yellow-cheese,goat-cheese,feta,bulgarian,kashkaval,butter,wine,olive-oil|
+etz|ממלכת החלבה|stall|ממתקים|#b0925a,#3a2214|#c9b07a,#8a5a35,#f2562a|גושי חלבה גדולים עם שלטים זוהרים בכתב יד|halva,tahini|
+etz|הפירות של איוב|stall|פירות וירקות|#46803a,#ffffff|#e2453a,#f2a63a,#7fb23a||apple,peach,grapes,orange,clementine,tomato,cucumber,potato,onion,carrot,zucchini,lemon,avocado,mushroom,cabbage,pepper,corn|

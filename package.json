@@ -1,5 +1,5 @@
 {
-  "name": "supermarket-minimap",
+  "name": "market-guide",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -8,10 +8,11 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "generate:stores": "node scripts/generate_mock_stores.mjs"
+    "build:map": "node scripts/build_machane_yehuda.mjs"
   },
   "dependencies": {
     "@fontsource-variable/rubik": "^5.3.1",
+    "@fontsource/karantina": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

@@ -1,11 +1,13 @@
 import '@fontsource-variable/rubik';
+import '@fontsource/karantina/400.css';
+import '@fontsource/karantina/700.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { StoreQuest } from './components/StoreQuest';
-import { stores } from './data/stores';
+import { App } from './components/App';
+import './components/app.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <StoreQuest stores={stores} />
+    <App />
   </StrictMode>,
 );

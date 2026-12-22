@@ -1,0 +1,14 @@
+name = "market-list-ai"
+main = "list-ai.mjs"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# The site that may call this service.
+ALLOWED_ORIGIN = "https://nadav-vee.github.io"
+
+# At most 10 lists a minute from one address.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
