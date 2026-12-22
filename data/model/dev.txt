@@ -1,0 +1,135 @@
+# שורות לכיוון המודל (לא מבחן). אותו מבנה כמו heldout.txt
+קילו מלפפון חממה|cucumber|
+שתי חבילות פטריות|mushroom|
+גזר וקישוא למרק|carrot,zucchini|
+בצלצלים לתבשיל|onion|
+פרגיות למנגל קילו וחצי|chicken-legs|
+כנפיים לתנור|chicken-legs|
+ענבים שחורים קילו|grapes|
+אגוזי פקאן|walnuts|
+חומוס ופיתות|hummus,pita|
+חומוס יבש לפלאפל|chickpeas|
+פלפל שחור טחון 100 גרם|black-pepper|
+פלפל אדום|pepper|
+שמן|oil|
+שמן זית|olive-oil|
+טונה|canned-tuna|
+סטייק טונה טרי|tuna-steak|
+רסק|tomato-paste|
+תירס קופסה 2|canned-corn|
+קפה נמס|coffee|
+משהו מתוק לילדים|?|
+ברוקולי|?|
+מטען לאייפון|?|
+אגסים|?|
+ספר בישול|?|
+כרטיס לרכבת|?|
+נייר אפיה|?|
+קילו תפוחי אדמה ושלושה בצלים|potato,onion|
+שום פטרוזיליה וכוסברה|garlic,parsley,coriander|
+זיתים מהכהן|olives|
+דג דניס מא.ר דגים|seabream|tapuach-03
+בייגלה חם|beigale|
+מיץ תפוזים|juice|
+יין לבן|white-wine|
+שתי שקיות תמרים|dates|
+עגבניות תמר ארוכות|tomato|
+פלאפל|?|
+כמהין|?|
+תות עץ|?|
+מלפפונים ארוכים ודקים|cucumber|
+עגבניות רכות לשקשוקה|tomato|
+בצל ענק|onion|
+גמבה לממולאים 6|pepper|
+חציל עגול|eggplant|
+חצילים לסלט חצילים|eggplant|
+כרוב קטן לסלט|cabbage|
+חסה לסנדוויצ'ים|lettuce|
+פטריות מוקרמות|mushroom|
+לימון לתה|lemon|
+תפוח עץ מתוק לסבתא|apple|
+בננות לא בשלות מדי|banana|
+ענבי תומפסון|grapes|
+אפרסק עסיסי|peach|
+מנגו לשייק|mango|
+אבוקדו לגוואקמולי 3|avocado|
+תותים לעוגת קצפת|strawberry|
+לחם אחיד פרוס|bread|
+לחם קל|bread|
+חלה עם צימוקים|challah|
+פיתה דרוזית|pita|
+בגט לכריכים|baguette|
+בורקס תפוא גדול|burekas|
+עוגיות מזרחיות|cookies|
+ביצים L 2 תבניות|eggs|
+בולגרית עיזים של פעם|bulgarian|
+גבינת פטה בשמן|feta|
+גבינה צהובה לטוסט|yellow-cheese|
+חלב תנובה|milk|
+זיתים ירוקים חריפים|olives|
+זיתים שחורים מגולענים 300 גרם|olives|
+מלפפון חמוץ במלח|pickles|
+חומוס אבו גוש|hummus|
+סחוג חריף אש|schug|
+נקניק בסגנון איטלקי|sausage|
+חזה עוף דק דק|chicken-breast|
+עוף לצלות|chicken|
+בשר טחון ללא שומן|ground-beef|
+אנטריקוט 300 גרם לסטייק|entrecote|
+בשר ראש לתבשיל ארוך|beef|
+סלמון עם עור|salmon|
+פילה מושט|tilapia|
+פפריקה הונגרית|paprika|
+כמון שלם|cumin|
+זעתר עם שומשום|zaatar|
+מלח שולחן|salt|
+שורש זנגביל|ginger|
+עדשים שחורות בלוגה|lentils|
+שעועית מש|beans|
+אורז פרסי 2 קילו|rice|
+שקדים בלי קליפה|almonds|
+קשיו בטעם גריל|cashew|
+בוטנים מצופים|peanuts|
+גרעינים קלויים במלח|sunflower|
+תמרים בלי חרצן|dates|
+שוקולד לבן לבישול|chocolate|
+חלבה בטעם קפה|halva|
+טחינה משומשום אתיופי|tahini|
+שמן לטיגון עמוק|oil|
+סוכר דק|sugar|
+קמח לפיצה|flour|
+פסטה קצרה|pasta|
+טונה סטארקיסט|canned-tuna|
+דבש אקליפטוס|honey|
+קפה לפינג'אן|coffee|
+תה עם לואיזה|tea|
+יין אדום מתוק לקידוש|wine|
+בירה בלגית|beer|
+מים קטנים 6|water|
+קולה בפחית|cola|
+זר לשולחן שבת|flowers|
+כוסות לשתייה חמה חד פעמי|disposable|
+עגבניה מלפפון בצל לסלט|tomato,cucumber,onion|
+שקדים וקשיו 200 גרם|almonds,cashew|
+לחם וחמאה|bread,butter|
+חזה עוף ותפוחי אדמה|chicken-breast,potato|
+קילו תפוזים וקילו קלמנטינות|orange,clementine|
+זעתר סומק ומלח|zaatar,sumac,salt|
+בירה ובוטנים למשחק|beer,peanuts|
+יין אדום ויין לבן|wine,white-wine|
+גבינה צפתית וגם לבנה|safed,labaneh|
+חוט תפירה|?|
+פנס|?|
+סוללה לשעון|?|
+קרם שיזוף|?|
+אבקת אפיה|?|
+פודינג|?|
+כביסה מהמכבסה|?|
+קפה מהרוסטרס 250 גרם|coffee|etz-01
+בורקס אצל חכמת הבורקס מחיפה|burekas|yehuda-27
+דג סלמון אצל דוד וצחי|salmon|tapuach-04
+ביצים מאוחיון|eggs|yehuda-11
+לחם מאחים חבה|bread|yehuda-14
+פיצוחים בשוק: שקדים|almonds|banai-02
+אצל עזורא בירה ויין|beer,wine|yehuda-20
+כמון ממימון|cumin|yehuda-08

@@ -9,7 +9,18 @@ export interface ListLine {
   amount: number;
   /** Ids to offer when nothing matched. */
   suggestions: string[];
+  /** The stall the shopper named next to it. */
+  stallId?: string;
 }
+
+/** Something found in a line. `start` and `end` count words. */
+export interface Match {
+  /** Null: an item the market does not sell. */
+  id: string | null;
+  start: number;
+  end: number;
+}
+export type Matcher = (words: readonly string[]) => { items: Match[]; stallId?: string };
 
 export interface Quantity {
   value: number;
@@ -90,7 +101,7 @@ export function toAmount(product: Product, quantity: Quantity | null): number {
 }
 
 /** Edit distance, giving up once it exceeds `limit`. */
-function editDistance(a: string, b: string, limit = 9): number {
+export function editDistance(a: string, b: string, limit = 9): number {
   if (Math.abs(a.length - b.length) > limit) return limit + 1;
   let row = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) {
@@ -136,7 +147,7 @@ function indexProducts(products: readonly Product[]): ProductIndex {
   return index;
 }
 
-const isQuantityWord = (token: string) => {
+export const isQuantityWord = (token: string) => {
   const bare = token.startsWith('ו') ? token.slice(1) : token;
   return [token, bare].some((t) => NUMBERS.has(t) || UNITS.has(t)) || /^\d/.test(token);
 };
@@ -156,6 +167,9 @@ function lookUp(index: ProductIndex, words: readonly string[]): string | undefin
   return undefined;
 }
 
+/** The product whose name or alias is exactly these words. */
+export const nameOf = (words: readonly string[], products: readonly Product[]) => indexProducts(products).exact.get(words.join(' '));
+
 export function suggestProducts(text: string, products: readonly Product[], count = 3): string[] {
   const words = normalize(text).split(' ').filter((w) => w && !isQuantityWord(w));
   const query = words.join(' ');
@@ -171,12 +185,10 @@ export function suggestProducts(text: string, products: readonly Product[], coun
 
 type ParsedLine = Omit<ListLine, 'id'>;
 
-function parseChunk(raw: string, products: readonly Product[], byId: ReadonlyMap<string, Product>): ParsedLine[] {
-  const tokens = normalize(raw).split(' ').filter(Boolean);
-  if (tokens.length === 0) return [];
+/** Finds products by their names, aliases and close spellings. */
+export function matchNames(tokens: readonly string[], products: readonly Product[]): Match[] {
   const index = indexProducts(products);
-
-  const matches: { id: string; start: number; end: number }[] = [];
+  const matches: Match[] = [];
   for (let i = 0; i < tokens.length; i++) {
     for (let size = Math.min(index.longest, tokens.length - i); size > 0; size--) {
       const id = lookUp(index, tokens.slice(i, i + size));
@@ -195,8 +207,20 @@ function parseChunk(raw: string, products: readonly Product[], byId: ReadonlyMap
       matches.push({ id, start: typo, end: typo + 1 });
     }
   }
+  return matches;
+}
+
+const LAST_LETTERS = new Map(Object.entries(FINALS).map(([last, letter]) => [letter, last]));
+/** Puts back the final letter forms that `normalize` removed. */
+const readable = (tokens: readonly string[]) => tokens.map((t) => t.replace(/[כמנפצ]$/, (c) => LAST_LETTERS.get(c)!)).join(' ');
+
+function parseChunk(raw: string, products: readonly Product[], byId: ReadonlyMap<string, Product>, match: Matcher): ParsedLine[] {
+  const tokens = normalize(raw).split(' ').filter(Boolean);
+  if (tokens.length === 0) return [];
+  const { items: matches, stallId } = match(tokens);
   if (matches.length === 0) {
-    if (tokens.every(isQuantityWord)) return [];
+    // Only an amount, or only the name of a stall.
+    if (stallId || tokens.every(isQuantityWord)) return [];
     const quantity = readQuantity(tokens);
     return [{ raw, productId: null, amount: quantity?.value ?? 1, suggestions: suggestProducts(raw, products) }];
   }
@@ -205,18 +229,22 @@ function parseChunk(raw: string, products: readonly Product[], byId: ReadonlyMap
   const gapAfter = (i: number) => tokens.slice(matches[i]!.end, matches[i + 1]?.start ?? tokens.length);
   // "עגבניות 2 קילו": the amount follows the product when nothing precedes the first one.
   const amountFollows = !readQuantity(gapBefore(0)) && readQuantity(gapAfter(matches.length - 1)) !== null;
-  return matches.map(({ id }, i) => {
+  return matches.map(({ id, start, end }, i) => {
     const quantity = readQuantity(amountFollows ? gapAfter(i) : gapBefore(i));
-    const written = matches.length === 1 ? raw : byId.get(id)!.name;
-    return { raw: written, productId: id, amount: toAmount(byId.get(id)!, quantity), suggestions: [] };
+    if (id === null) {
+      const written = matches.length === 1 ? raw : readable(tokens.slice(start, end));
+      return { raw: written, productId: null, amount: quantity?.value ?? 1, suggestions: suggestProducts(written, products) };
+    }
+    const product = byId.get(id)!;
+    return { raw: matches.length === 1 ? raw : product.name, productId: id, amount: toAmount(product, quantity), suggestions: [], ...(stallId && { stallId }) };
   });
 }
 
 /** Turns free text into list lines, joining repeated products. */
-export function parseList(text: string, products: readonly Product[]): ListLine[] {
+export function parseList(text: string, products: readonly Product[], match: Matcher = (words) => ({ items: matchNames(words, products) })): ListLine[] {
   const byId = new Map(products.map((p) => [p.id, p]));
   const chunks = text.split(/[\n;•|]|,(?!\d)|(?<!\d),/).map((c) => c.replace(/^[\s\-–*·.\d]*[.)]\s+|^[\s\-–*·✓]+/, '').trim());
-  return mergeLines(chunks.flatMap((chunk) => parseChunk(chunk, products, byId)));
+  return mergeLines(chunks.flatMap((chunk) => parseChunk(chunk, products, byId, match)));
 }
 
 export function mergeLines(parsed: readonly ParsedLine[]): ListLine[] {
@@ -225,6 +253,7 @@ export function mergeLines(parsed: readonly ParsedLine[]): ListLine[] {
     const same = line.productId === null ? undefined : lines.find((l) => l.productId === line.productId);
     if (same) {
       same.amount = Math.round((same.amount + line.amount) * 1000) / 1000;
+      same.stallId ??= line.stallId;
       if (same.raw !== line.raw) same.raw += ` + ${line.raw}`;
     } else lines.push({ ...line, id: `line-${lines.length + 1}` });
   }

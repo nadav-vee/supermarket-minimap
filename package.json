@@ -8,7 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "build:map": "node scripts/build_machane_yehuda.mjs"
+    "build:map": "node scripts/build_machane_yehuda.mjs",
+    "train:list": "node scripts/model/make_data.mjs .model-data 300000 && python3 scripts/model/train.py .model-data src/model/list-model.bin 3600 6000",
+    "test:list": "node scripts/model/evaluate.mjs src/model/list-model.bin data/model/heldout.txt .model-data/phrases.json"
   },
   "dependencies": {
     "@fontsource-variable/rubik": "^5.3.1",

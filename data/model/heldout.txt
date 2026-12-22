@@ -1,0 +1,170 @@
+# מבחן: שורה כמו שקונה כותב | המוצרים הנכונים לפי הסדר (? = לא נמכר במפה) | דוכן, אם הוזכר
+# הקובץ הזה לעולם לא משמש לאימון.
+תביא לי קילו עגבניות יפות|tomato|
+עגבניות שרי מתוקות חבילה|tomato|
+עגבנית קילו|tomato|
+2 קילו מלפפונים קטנים ופריכים|cucumber|
+מלפפוניםם|cucumber|
+בצל יבש 3 יח|onion|
+כמה בצלים לטיגון|onion|
+בצל סגול אחד לסלט|red-onion|
+צרור בצל ירוק טרי|scallion|
+שום|garlic|
+ראש שום אחד|garlic|
+תפוחי אדמה אדומים 2 קילו|potato|
+תפוחי אדמא|potato|
+תפודים לאפייה|potato|
+בטטות כתומות לתנור|sweet-potato|
+גזר גמדי|carrot|
+גמבה אדומה וצהובה|pepper|
+פלפלים צבעוניים 4|pepper|
+פלפל חריף ירוק קטן|hot-pepper|
+חציל בלאדי גדול|eggplant|
+קישואים למילוי|zucchini|
+זוקיני 3|zucchini|
+כרוב סגול|cabbage|
+כרובית יפה|cauliflower|
+חסה אייסברג|lettuce|
+תירס טרי 4 קלחים|corn|
+פטריות שמפיניון סלסלה|mushroom|
+פטרוזליה צרור|parsley|
+כוסברא|coriander|
+קצת נענע לתה|mint|
+שמיר למרק|dill|
+לימונים חמוצים 5|lemon|
+תפוחים ירוקים גרנד סמית|apple|
+תפוחי פינק ליידי|apple|
+תפוזים למיץ 3 קילו|orange|
+קלמנטינות קלות לקילוף|clementine|
+אשכול בננות|banana|
+ענבים בלי גרעינים|grapes|
+נקטרינות|peach|
+חצי אבטיח|watermelon|
+מנגו בשל|mango|
+אבוקדו האס רך|avocado|
+תות שדה טרי|strawberry|
+רימון אחד גדול|pomegranate|
+לחם שחור פרוס|bread|
+לחם שיפון|whole-bread|
+לחם מחמצת גדול מטלר|sourdough|banai-08
+2 חלות לשבת|challah|
+חלה מתוקה|challah|
+פיתות טריות 10|pita|
+לאפות|lafa|
+באגט צרפתי|baguette|
+בייגלה עם שומשום|beigale|
+רוגלך שוקולד חצי קילו ממרציפן|rugelach|
+בורקס גבינה|burekas|
+עוגיות עבאדי מלוחות|cookies|
+תבנית ביצים L|eggs|
+30 ביצים גדולות|eggs|
+בולגרית 5%|bulgarian|
+גבינה בולגרית מעיזים רבע קילו|bulgarian|
+צפתית מלוחה|safed|
+קצת פטה יוונית|feta|
+קשקבל כבשים|kashkaval|
+גבינה צהובה פרוסה 200 גרם|yellow-cheese|
+גבינת עיזים רכה|goat-cheese|
+לבנה דרוזית|labaneh|
+חלב 3 אחוז|milk|
+2 קרטון חלב|milk|
+חמאה לאפייה|butter|
+קוטג 5%|cottage|
+זיתים סוריים דפוקים|olives|
+זיתי קלמטה|olives|
+חמוצים|pickles|
+חומוס עם פטריות מוכן|hummus|
+מטבוחה פיקנטית|matbucha|
+סלט חצילים במיונז|eggplant-salad|
+סחוג תימני אדום|schug|
+הריסה מרוקאית|harissa|
+פסטרמה הודו פרוסה|sausage|
+נקניקיות לילדים|hotdogs|
+חזה עוף פרוס לשניצל דק|chicken-breast|
+עוף שלם מנוקה|chicken|
+שוקיים של עוף|chicken-legs|
+טחון בקר חצי קילו|ground-beef|
+2 סטייק אנטריקוט עבה|entrecote|
+בשר לחמין|beef|
+בשר לגולאש קילו|beef|
+צלעות כבש|lamb|
+פילה סלמון טרי בלי עצמות|salmon|
+מושט שלם|tilapia|
+דניס 2 דגים|seabream|
+קרפיון טחון לגפילטע|carp|
+פפריקה חריפה|paprika|
+כמון טחון 50 גרם|cumin|
+כורכום|turmeric|
+פלפל שחור גרוס|black-pepper|
+זעתר טרי מהמפעל|zaatar|
+מקלות קינמון|cinnamon|
+חוויג לתבשיל|hawaij|
+מלח גס|salt|
+זנגוויל טרי|ginger|
+עדשים כתומות למרק|lentils|
+חומוס יבש חצי קילו|chickpeas|
+שעועית לבנה גדולה|beans|
+אורז יסמין|rice|
+בורגול דק לטאבולה|bulgur|
+שקדים מולבנים|almonds|
+אגוזי מלך קלופים|walnuts|
+קשיו קלוי לא מלוח|cashew|
+פיסטוק קלוי|pistachio|
+גרעיני דלעת|?|
+גרעינים שחורים לשבת|sunflower|
+תמר מג'הול|dates|
+צימוקים כהים|raisins|
+סוכריות לילדים|candy|
+שוקולד מריר|chocolate|
+חלבה עם פיסטוק|halva|
+טחינה גולמית הר ברכה|tahini|
+שמן זית כתית מעולה|olive-oil|
+שמן קנולה|oil|
+סוכר חום|sugar|
+קמח תופח|flour|
+ספגטי|pasta|
+רסק עגבניות קופסה|tomato-paste|
+4 טונה בשמן|canned-tuna|
+דבש פרחי בר|honey|
+קפה שחור עלית|coffee|
+קפה טורקי עם הל|coffee|
+תה ירוק|tea|
+יין אדום יבש לשבת|wine|
+בקבוק יין לבן קר|white-wine|
+שישיית בירה גולדסטאר|beer|
+שישיית מים|water|
+קולה זירו|cola|
+מיץ גזר סחוט|juice|
+זר פרחים לשבת|flowers|
+נייר טואלט 32 גלילים|tissue|
+צלחות חד פעמי|disposable|
+סוללות AA|?|
+מברגה|?|
+נרות שבת|?|
+יוגורט טבעי|?|
+קורנפלקס|?|
+אקונומיקה|?|
+משחת שיניים|?|
+שוקו|?|
+עגבניות ומלפפונים וגם חסה|tomato,cucumber,lettuce|
+קילו עגבניות חצי קילו בצל ושני לימונים|tomato,onion,lemon|
+חלב ביצים ולחם|milk,eggs,bread|
+פפריקה כמון וכורכום 100 גרם מכל אחד|paprika,cumin,turmeric|
+צריך לקנות תפוחי אדמה וגזר למרק|potato,carrot|
+גבינה בולגרית וזיתים ירוקים|bulgarian,olives|
+שקדים צימוקים ותמרים|almonds,raisins,dates|
+אל תשכחי חלות ויין לקידוש|challah,wine|
+בשר טחון קילו ופטרוזיליה|ground-beef,parsley|
+קצת סלמון ולימון|salmon,lemon|
+נענע ולימון ללימונדה|mint,lemon|
+גבינה צהובה מבאשר|yellow-cheese|etz-21
+רוגלך מפילאס|rugelach|etz-16
+תבלינים מפדידה כמון ופפריקה|cumin,paprika|banai-05
+דגים אצל אלי דגים סלמון|salmon|banai-06
+חלבה מממלכת החלבה|halva|etz-22
+ירקות מעליזה: עגבניות וחסה|tomato,lettuce|banai-07
+חמוצים משמשון|pickles|yehuda-06
+קפה מרוסטרס|coffee|etz-01
+בשר טחון מאטליז סימן טוב|ground-beef|tapuach-06
+זיתים מכהן חמוצים|olives|yehuda-18
+טחינה מטחינה המלך|tahini|etz-05

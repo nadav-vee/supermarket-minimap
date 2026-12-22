@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { builtInMarket } from '../data/market';
 import { forgetSavedMarket, loadSavedMarket, saveMarket } from '../services/marketStorage';
-import { readShoppingList } from '../services/readList';
+import { loadListModel, readShoppingList } from '../services/readList';
 import type { Market } from '../types/market';
 import { marketProblems } from '../utils/marketFiles';
 import type { ListLine } from '../utils/parseList';
@@ -31,6 +31,9 @@ export function App() {
   const [problem, setProblem] = useState<string | null>(null);
 
   useEffect(() => {
+    loadListModel().catch(() => {}); // Ready before the list is; tried again when it is read.
+  }, []);
+  useEffect(() => {
     loadSavedMarket()
       .then((saved) => {
         if (saved && marketProblems(saved).length === 0) setMarket(saved as Market);
@@ -54,7 +57,7 @@ export function App() {
   const submit = async () => {
     setIsReading(true);
     setProblem(null);
-    const { lines: read } = await readShoppingList(text, market);
+    const read = await readShoppingList(text, market);
     setIsReading(false);
     if (read.length === 0) return setProblem('לא מצאנו מוצרים ברשימה. כתבו מוצר בכל שורה, למשל "קילו עגבניות".');
     setLines(read);

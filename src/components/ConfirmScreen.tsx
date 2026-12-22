@@ -41,7 +41,10 @@ export function ConfirmScreen({ market, lines, onLines, onBack, onStart }: Props
   const products = useMemo(() => new Map(market.products.map((p) => [p.id, p])), [market]);
   const stalls = useMemo(() => new Map(market.stalls.map((s) => [s.id, s])), [market]);
   const items = useMemo(
-    () => lines.flatMap(({ id, productId, amount }): PlanItem[] => (productId === null ? [] : [{ id, productId, amount, ...(chosen[id] && { stallId: chosen[id] }) }])),
+    () => lines.flatMap(({ id, productId, amount, stallId }): PlanItem[] => {
+      const wanted = chosen[id] ?? stallId;
+      return productId === null ? [] : [{ id, productId, amount, ...(wanted && { stallId: wanted }) }];
+    }),
     [lines, chosen],
   );
   const plan = useMemo(() => planShopping(market, items, entranceNode(entranceId), mode), [market, items, entranceId, mode]);
@@ -138,7 +141,7 @@ export function ConfirmScreen({ market, lines, onLines, onBack, onStart }: Props
                     <li key={id} className="item">
                       <button className="item-product" onClick={() => setEditing({ kind: 'product', id })} aria-label={`${product.name}, החלפת מוצר`}>
                         <span className="emoji">{product.emoji}</span>
-                        <span><b>{product.name}</b>{line.raw !== product.name && <small>כתבתם: {line.raw}</small>}</span>
+                        <span><b>{product.name}</b>{line.raw !== product.name && <small>כתבתם: {line.raw}</small>}{!chosen[id] && line.stallId && line.stallId !== stall.id && <small>ב{stalls.get(line.stallId)?.name} אין את זה במפה</small>}</span>
                       </button>
                       <PriceTag price={offer.price * line.amount} estimated={offer.estimated} />
                       <div className="item-tools">

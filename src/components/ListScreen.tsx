@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import type { Market } from '../types/market';
-import { hasListAi } from '../services/readList';
 import { MapIcon } from './icons';
 
 const EXAMPLE = `קילו עגבניות
@@ -52,7 +51,7 @@ export function ListScreen({ market, text, isReading, problem, onText, onSubmit,
           {text
             ? <button type="button" className="text-button" onClick={() => onText('')}>ניקוי</button>
             : <button type="button" className="text-button" onClick={() => onText(EXAMPLE)}>רשימה לדוגמה</button>}
-          <small className="muted">{hasListAi ? 'הרשימה נקראת בעזרת AI' : 'הרשימה נקראת במכשיר'}</small>
+          <small className="muted">מודל AI קורא את הרשימה בתוך הטלפון</small>
         </div>
         {((touched && !text.trim()) || problem) && <p className="alert" role="alert">{problem ?? 'הרשימה ריקה. כתבו לפחות מוצר אחד.'}</p>}
         <button className="primary" disabled={isReading}>{isReading ? 'קוראים את הרשימה…' : 'תכנון מסלול'}</button>

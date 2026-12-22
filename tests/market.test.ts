@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest';
 import { cameraDirection } from '../src/hooks/useSensors';
 import { gpsToMap } from '../src/hooks/useShopper';
 import { builtInMarket as market } from '../src/data/market';
-import { linesFromAi } from '../src/services/readList';
 import type { Market, Point } from '../src/types/market';
 import { Camera } from '../src/utils/camera';
 import { distance } from '../src/utils/geometry';
@@ -148,16 +147,5 @@ describe('photo colours', () => {
     expect(dominantColors(pixels, 2)).toEqual(['#d21e1e', '#f0d21e']);
     expect(readableOn('#f0d21e')).toBe('#1a1a1a');
     expect(readableOn('#1c5fae')).toBe('#ffffff');
-  });
-});
-
-describe('AI list service', () => {
-  it('turns answers into list lines and rejects anything else', () => {
-    const lines = linesFromAi({ lines: [
-      { raw: 'עגבניות לסלט', productId: 'tomato', quantity: 500, unit: 'g' },
-      { raw: 'משהו מתוק', productId: 'invented', quantity: null, unit: null },
-    ] }, market);
-    expect(lines).toMatchObject([{ productId: 'tomato', amount: 0.5 }, { productId: null, raw: 'משהו מתוק' }]);
-    expect(() => linesFromAi({ nope: 1 }, market)).toThrow();
   });
 });
