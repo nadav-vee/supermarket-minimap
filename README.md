@@ -3,6 +3,8 @@
 Pick a shopping list, get the shortest walk through the store, and collect the items on an RPG-style map.
 Stores are plain JSON files: the code knows nothing about any particular shop.
 
+**Play it:** https://nadav-vee.github.io/supermarket-minimap/ (updated on every push to `main`)
+
 ```bash
 npm install
 npm run dev       # play it

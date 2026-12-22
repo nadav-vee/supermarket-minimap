@@ -1,3 +1,4 @@
+# Builds main and publishes it to the gh-pages branch, which GitHub Pages serves.
 name: Deploy to GitHub Pages
 
 on:
@@ -6,20 +7,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,9 +24,19 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
         with:
-          path: dist
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          ref: gh-pages
+          path: site
+      - name: Publish
+        working-directory: site
+        run: |
+          git rm -rqf .
+          cp -r ../dist/. .
+          touch .nojekyll
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Publish $GITHUB_SHA"
+          git push
